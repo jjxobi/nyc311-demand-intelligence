@@ -31,13 +31,13 @@
   },
   "HEAT/HOT WATER": {
     "model_type": "prophet",
-    "mae": 223.07,
-    "rmse": 307.11,
-    "mape": 60.01,
-    "mlflow_run_id": "4b86ea85504c4a1e9ff83a53058be9d6",
-    "mlflow_version": 2,
+    "mae": 217.16,
+    "rmse": 368.98,
+    "mape": 64.41,
+    "mlflow_run_id": "85446837a34b4cc6b257b24004228d46",
+    "mlflow_version": 3,
     "promoted": true,
-    "promotion_reason": "mape 60.01 <= production mape 60.01"
+    "promotion_reason": "mape 64.41 <= production's 64.41 on the same test window"
   },
   "Illegal Parking": {
     "model_type": "prophet",
@@ -71,13 +71,13 @@
   },
   "Noise - Street/Sidewalk": {
     "model_type": "prophet",
-    "mae": 243.11,
-    "rmse": 332.36,
-    "mape": 39.75,
-    "mlflow_run_id": "7c2334ac0fd74acd9d09464d3c3dff64",
-    "mlflow_version": 2,
+    "mae": 212.58,
+    "rmse": 261.38,
+    "mape": 47.21,
+    "mlflow_run_id": "d3620351bd714a24b64529e8682e7de2",
+    "mlflow_version": 3,
     "promoted": true,
-    "promotion_reason": "mape 39.75 <= production mape 39.75"
+    "promotion_reason": "mape 47.21 <= production's 47.21 on the same test window"
   },
   "PAINT/PLASTER": {
     "model_type": "lightgbm",
@@ -104,8 +104,8 @@
     "mae": 53.17,
     "rmse": 125.41,
     "mape": 61.65,
-    "mlflow_run_id": "2937171f639e4e10b148d95fd51b6f09",
-    "mlflow_version": 3,
+    "mlflow_run_id": "6a76124db59f48478a1e9fcb6c9e841a",
+    "mlflow_version": 4,
     "promoted": true,
     "promotion_reason": "mape 61.65 <= production's 61.65 on the same test window"
   },
@@ -134,8 +134,8 @@
     "mae": 141.15,
     "rmse": 357.46,
     "mape": 270.81,
-    "mlflow_run_id": "04492961b4b043d69600474386518c68",
-    "mlflow_version": 3,
+    "mlflow_run_id": "0ea89b9a5c894035bb0ae5615d8cf7a8",
+    "mlflow_version": 4,
     "promoted": true,
     "promotion_reason": "mape 270.81 <= production's 270.81 on the same test window"
   }

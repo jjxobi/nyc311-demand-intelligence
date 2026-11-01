@@ -202,5 +202,59 @@
         "promotion_reason": "mape 270.81 <= production's 270.81 on the same test window"
       }
     }
+  },
+  {
+    "timestamp": "2026-11-01T12:42:08.356653+00:00",
+    "window_days": 30,
+    "forced": false,
+    "dry_run": false,
+    "candidates": {
+      "HEAT/HOT WATER": "drift: trailing MAPE 115.3% vs baseline 60.0%",
+      "Noise - Street/Sidewalk": "drift: trailing MAPE 57.1% vs baseline 39.8%",
+      "Sewer": "drift: trailing MAPE 119.3% vs baseline 61.6%",
+      "Water System": "drift: trailing MAPE 760.8% vs baseline 270.8%"
+    },
+    "retrained": {
+      "HEAT/HOT WATER": {
+        "model_type": "prophet",
+        "mae": 217.16,
+        "rmse": 368.98,
+        "mape": 64.41,
+        "mlflow_run_id": "85446837a34b4cc6b257b24004228d46",
+        "mlflow_version": 3,
+        "promoted": true,
+        "promotion_reason": "mape 64.41 <= production's 64.41 on the same test window"
+      },
+      "Noise - Street/Sidewalk": {
+        "model_type": "prophet",
+        "mae": 212.58,
+        "rmse": 261.38,
+        "mape": 47.21,
+        "mlflow_run_id": "d3620351bd714a24b64529e8682e7de2",
+        "mlflow_version": 3,
+        "promoted": true,
+        "promotion_reason": "mape 47.21 <= production's 47.21 on the same test window"
+      },
+      "Sewer": {
+        "model_type": "lightgbm",
+        "mae": 53.17,
+        "rmse": 125.41,
+        "mape": 61.65,
+        "mlflow_run_id": "6a76124db59f48478a1e9fcb6c9e841a",
+        "mlflow_version": 4,
+        "promoted": true,
+        "promotion_reason": "mape 61.65 <= production's 61.65 on the same test window"
+      },
+      "Water System": {
+        "model_type": "lightgbm",
+        "mae": 141.15,
+        "rmse": 357.46,
+        "mape": 270.81,
+        "mlflow_run_id": "0ea89b9a5c894035bb0ae5615d8cf7a8",
+        "mlflow_version": 4,
+        "promoted": true,
+        "promotion_reason": "mape 270.81 <= production's 270.81 on the same test window"
+      }
+    }
   }
 ]
