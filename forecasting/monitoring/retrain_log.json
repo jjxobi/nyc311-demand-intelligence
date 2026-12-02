@@ -256,5 +256,169 @@
         "promotion_reason": "mape 270.81 <= production's 270.81 on the same test window"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-02T01:12:40.504342+00:00",
+    "window_days": 30,
+    "forced": false,
+    "dry_run": false,
+    "candidates": {
+      "Air Quality": "drift: trailing MAPE 43.5% vs baseline 24.0%",
+      "Blocked Driveway": "stale: production model is 49 days old",
+      "Damaged Tree": "stale: production model is 49 days old",
+      "HEAT/HOT WATER": "drift: trailing MAPE 119.6% vs baseline 64.4%",
+      "Illegal Parking": "stale: production model is 49 days old",
+      "Noise - Commercial": "stale: production model is 49 days old",
+      "Noise - Residential": "stale: production model is 49 days old",
+      "Noise - Street/Sidewalk": "stale: production model is 31 days old",
+      "PAINT/PLASTER": "stale: production model is 49 days old",
+      "PLUMBING": "stale: production model is 49 days old",
+      "Sewer": "drift: trailing MAPE 119.3% vs baseline 61.6%",
+      "Street Condition": "stale: production model is 49 days old",
+      "Traffic Signal Condition": "stale: production model is 49 days old",
+      "Water System": "drift: trailing MAPE 760.8% vs baseline 270.8%"
+    },
+    "retrained": {
+      "Air Quality": {
+        "model_type": "lightgbm",
+        "mae": 6.28,
+        "rmse": 8.18,
+        "mape": 28.68,
+        "mlflow_run_id": "1d18bc30b2a7474880c77b2de30b3b3d",
+        "mlflow_version": 4,
+        "promoted": true,
+        "promotion_reason": "mape 28.68 <= production's 28.68 on the same test window"
+      },
+      "Blocked Driveway": {
+        "model_type": "lightgbm",
+        "mae": 37.13,
+        "rmse": 46.57,
+        "mape": 6.46,
+        "mlflow_run_id": "134436e340f94ad1a8c5b7ff0357a183",
+        "mlflow_version": 3,
+        "promoted": true,
+        "promotion_reason": "mape 6.46 <= production's 6.46 on the same test window"
+      },
+      "Damaged Tree": {
+        "model_type": "lightgbm",
+        "mae": 52.49,
+        "rmse": 116.05,
+        "mape": 45.08,
+        "mlflow_run_id": "b625fd07bb724edea712b208bc27ceeb",
+        "mlflow_version": 3,
+        "promoted": true,
+        "promotion_reason": "mape 45.08 <= production's 45.08 on the same test window"
+      },
+      "HEAT/HOT WATER": {
+        "model_type": "prophet",
+        "mae": 500.99,
+        "rmse": 701.27,
+        "mape": 88.77,
+        "mlflow_run_id": "b634b9eb574e4054b14e92c88ca479b6",
+        "mlflow_version": 4,
+        "promoted": true,
+        "promotion_reason": "mape 88.77 <= production's 88.77 on the same test window"
+      },
+      "Illegal Parking": {
+        "model_type": "prophet",
+        "mae": 194.98,
+        "rmse": 248.21,
+        "mape": 10.39,
+        "mlflow_run_id": "10acee903e7e4edf8bb3362129974969",
+        "mlflow_version": 4,
+        "promoted": true,
+        "promotion_reason": "mape 10.39 <= production's 10.39 on the same test window"
+      },
+      "Noise - Commercial": {
+        "model_type": "lightgbm",
+        "mae": 27.37,
+        "rmse": 35.72,
+        "mape": 16.51,
+        "mlflow_run_id": "bc9bd7dc18e144c4814b3863cc18446c",
+        "mlflow_version": 3,
+        "promoted": true,
+        "promotion_reason": "mape 16.51 <= production's 16.51 on the same test window"
+      },
+      "Noise - Residential": {
+        "model_type": "lightgbm",
+        "mae": 135.19,
+        "rmse": 192.0,
+        "mape": 11.65,
+        "mlflow_run_id": "59265070319c4514b09e8b15ad90a109",
+        "mlflow_version": 3,
+        "promoted": true,
+        "promotion_reason": "mape 11.65 <= production's 11.65 on the same test window"
+      },
+      "Noise - Street/Sidewalk": {
+        "model_type": "prophet",
+        "mae": 166.72,
+        "rmse": 223.88,
+        "mape": 42.51,
+        "mlflow_run_id": "1776bae97c2f46f0a1c9a5f011333634",
+        "mlflow_version": 4,
+        "promoted": true,
+        "promotion_reason": "mape 42.51 <= production's 42.51 on the same test window"
+      },
+      "PAINT/PLASTER": {
+        "model_type": "lightgbm",
+        "mae": 27.63,
+        "rmse": 37.74,
+        "mape": 13.42,
+        "mlflow_run_id": "99777d7f978946f48d72207c65d93ab3",
+        "mlflow_version": 3,
+        "promoted": true,
+        "promotion_reason": "mape 13.42 <= production's 13.42 on the same test window"
+      },
+      "PLUMBING": {
+        "model_type": "lightgbm",
+        "mae": 28.61,
+        "rmse": 36.98,
+        "mape": 12.96,
+        "mlflow_run_id": "c99144ed85b64cae8cc9e06d19fcd25a",
+        "mlflow_version": 3,
+        "promoted": true,
+        "promotion_reason": "mape 12.96 <= production's 12.96 on the same test window"
+      },
+      "Sewer": {
+        "model_type": "lightgbm",
+        "mae": 53.17,
+        "rmse": 125.41,
+        "mape": 61.65,
+        "mlflow_run_id": "2e713bdc99d94616a11a3f5179f0f55c",
+        "mlflow_version": 5,
+        "promoted": true,
+        "promotion_reason": "mape 61.65 <= production's 61.65 on the same test window"
+      },
+      "Street Condition": {
+        "model_type": "lightgbm",
+        "mae": 30.04,
+        "rmse": 39.47,
+        "mape": 15.27,
+        "mlflow_run_id": "0852685b3f674ef9bc48b7a04f89340c",
+        "mlflow_version": 3,
+        "promoted": true,
+        "promotion_reason": "mape 15.27 <= production's 15.27 on the same test window"
+      },
+      "Traffic Signal Condition": {
+        "model_type": "lightgbm",
+        "mae": 39.11,
+        "rmse": 61.17,
+        "mape": 35.58,
+        "mlflow_run_id": "da147ce6d877477c96a4601b2b29de85",
+        "mlflow_version": 3,
+        "promoted": true,
+        "promotion_reason": "mape 35.58 <= production's 35.58 on the same test window"
+      },
+      "Water System": {
+        "model_type": "lightgbm",
+        "mae": 141.15,
+        "rmse": 357.46,
+        "mape": 270.81,
+        "mlflow_run_id": "e4e09423f8cc49799fca6be718eecb2d",
+        "mlflow_version": 5,
+        "promoted": true,
+        "promotion_reason": "mape 270.81 <= production's 270.81 on the same test window"
+      }
+    }
   }
 ]
